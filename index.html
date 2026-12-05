@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Choosing Partners Safely</title>
+<meta name="description" content="Early findings from the University of Bath Preventative Safeguarding VIP survey on how young adults stay safe when choosing romantic partners.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,300..800&display=swap">
+<style>
+/* Layout: mobile-first single column; from 1024px a 2-column editorial grid with a vertical section rail, forest bands that own whole regions, and a ruled stat grid. */
+:root {
+  --paper: #f1f4ee;
+  --surface: #ffffff;
+  --ink: #10241b;
+  --ink-2: #4e5f56;
+  --line: #d6ded3;
+  --forest: #173d2e;
+  --on-forest: #eaf2e6;
+  --on-forest-2: #b5c9b9;
+  --forest-line: rgba(234, 242, 230, 0.18);
+  --sage: #d3e4c5;
+  --on-sage-2: #3f5446;
+  --leaf: #2f8a55;
+  --leaf-ink: #1f6b40;
+  --leaf-soft: #e3f0df;
+  --signal: #d2432b;
+  --signal-ink: #a8321e;
+  --signal-soft: #fbe7e2;
+  --track: rgba(16, 36, 27, 0.12);
+  --select: #cfe5c3;
+  --bar: #6e9e7e;
+  --bar-top: #173d2e;
+  --font-display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", sans-serif;
+  --font-body: "Atkinson Hyperlegible", "Segoe UI", -apple-system, sans-serif;
+  --s-label: 0.75rem;
+  --s-small: 0.875rem;
+  --s-body: 1.0625rem;
+  --s-lead: 1.25rem;
+  --s-h3: 1.3rem;
+  --s-h2: clamp(1.7rem, 1.3rem + 1.6vw, 2.4rem);
+  --s-h1: clamp(2.9rem, 1.6rem + 6vw, 6rem);
+  --s-figure: clamp(2.8rem, 2rem + 3vw, 4.2rem);
+  --radius: 18px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0e1512; --surface: #141d18; --ink: #e7eee8; --ink-2: #a3b2a8; --line: #25322b;
+    --forest: #173a2b; --on-forest: #eaf2e6; --on-forest-2: #a9bfae; --forest-line: rgba(234, 242, 230, 0.16);
+    --sage: #1f3327; --on-sage-2: #a9bfae; --leaf: #5cc287; --leaf-ink: #7fd3a1; --leaf-soft: #16291e;
+    --signal: #f0684f; --signal-ink: #f58a75; --signal-soft: #2e1915; --track: rgba(231, 238, 232, 0.14); --select: #2c5a3e;
+    --bar: #3f7a55; --bar-top: #5cc287;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0e1512; --surface: #141d18; --ink: #e7eee8; --ink-2: #a3b2a8; --line: #25322b;
+  --forest: #173a2b; --on-forest: #eaf2e6; --on-forest-2: #a9bfae; --forest-line: rgba(234, 242, 230, 0.16);
+  --sage: #1f3327; --on-sage-2: #a9bfae; --leaf: #5cc287; --leaf-ink: #7fd3a1; --leaf-soft: #16291e;
+  --signal: #f0684f; --signal-ink: #f58a75; --signal-soft: #2e1915; --track: rgba(231, 238, 232, 0.14); --select: #2c5a3e;
+  --bar: #3f7a55; --bar-top: #5cc287;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scrollbar-color: var(--on-sage-2) var(--paper); }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--s-body);
+  line-height: 1.6;
+  caret-color: var(--leaf);
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--select); color: var(--ink); }
+a { color: inherit; text-decoration-color: var(--leaf); text-decoration-thickness: 2px; text-underline-offset: 0.22em; }
+a:hover { text-decoration-color: currentColor; }
+:focus-visible { outline: 3px solid var(--leaf); outline-offset: 3px; border-radius: 6px; }
+h1, h2, h3 { font-family: var(--font-display); margin: 0; text-wrap: balance; }
+h2 { font-size: var(--s-h2); font-weight: 650; line-height: 1.08; letter-spacing: -0.02em; }
+h3 { font-size: var(--s-h3); font-weight: 650; line-height: 1.2; letter-spacing: -0.01em; }
+p { margin: 0; }
+ul { margin: 0; padding: 0; list-style: none; }
+.num { font-variant-numeric: tabular-nums; }
+.wrap {
+  max-width: 1240px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.measure { max-width: 66ch; }
+.source { font-size: var(--s-small); color: var(--ink-2); }
+.smallcaps { font-size: var(--s-label); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+
+/* Section frame: rail + body. The rail names the section and only shows from 1024px. */
+.sec { padding-block: 3.5rem; }
+.sec + .sec { border-top: 1px solid var(--line); }
+.frame { display: grid; gap: 1.5rem; }
+.rail { display: none; }
+.body { display: grid; gap: 1.6rem; min-width: 0; }
+
+/* Hero */
+.hero { background: var(--forest); color: var(--on-forest); margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: env(safe-area-inset-top, 0px); }
+.hero .wrap { padding-block: 1.25rem 0; }
+.bar { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; justify-content: space-between; align-items: center; padding-bottom: 1.25rem; border-bottom: 1px solid var(--forest-line); }
+.brand { font-family: var(--font-display); font-weight: 650; font-size: 1rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.6rem; }
+.brand span { color: var(--on-forest-2); font-weight: 450; }
+.draft { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.35rem 0.8rem; border: 1px solid var(--forest-line); border-radius: 999px; font-size: var(--s-small); color: var(--on-forest); }
+.draft::before { content: ""; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--sage); }
+.hero-grid { display: grid; gap: 2rem; padding-block: 2.75rem 3rem; }
+.hero h1 { font-size: var(--s-h1); font-weight: 700; line-height: 0.94; letter-spacing: -0.035em; }
+.hero h1 .flag-r { color: #ff8c75; }
+.hero h1 .flag-g { color: #9fdc9c; }
+.dek { font-size: var(--s-lead); line-height: 1.5; color: var(--on-forest); max-width: 34ch; margin-top: 1.4rem; }
+.meta { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; margin-top: 1.6rem; color: var(--on-forest-2); font-size: var(--s-small); }
+.meta b { color: var(--on-forest); }
+
+.gap-card { background: var(--sage); color: var(--ink); border-radius: var(--radius); padding: 1.5rem; display: grid; gap: 1.25rem; align-content: start; }
+.gap-card h2 { font-size: clamp(1.4rem, 1.2rem + 0.8vw, 1.8rem); }
+.ring-row { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1.1rem; align-items: center; padding-top: 1.1rem; border-top: 1px solid rgba(16, 36, 27, 0.16); }
+.ring { width: 104px; height: 104px; display: block; }
+.ring .trk { fill: none; stroke: var(--track); stroke-width: 10; }
+.ring .val { fill: none; stroke-width: 10; stroke-linecap: round; transform: rotate(-90deg); transform-origin: 50% 50%; }
+.ring text { font-family: var(--font-display); fill: var(--ink); }
+.ring .big { font-size: 38px; font-weight: 400; }
+.ring .of { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; fill: var(--on-sage-2); }
+.ring-row p { font-size: 1.05rem; line-height: 1.45; }
+.ring-row strong { font-family: var(--font-display); font-weight: 650; }
+.gap-card .source { color: var(--on-sage-2); }
+
+/* Confidence narrative */
+.pull { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.45rem, 1.15rem + 1.2vw, 2.1rem); line-height: 1.25; letter-spacing: -0.015em; max-width: 30ch; }
+.pull-note { font-size: var(--s-small); color: var(--ink-2); margin-top: 0.6rem; }
+.two { display: grid; gap: 2rem; }
+
+/* Flags */
+.flags { display: grid; gap: 1rem; }
+.flag-panel { border-radius: var(--radius); padding: 1.5rem; display: grid; gap: 1.2rem; align-content: start; min-width: 0; }
+.flag-panel.green { background: var(--leaf-soft); }
+.flag-panel.red { background: var(--signal-soft); }
+.flag-head { display: flex; align-items: center; gap: 0.7rem; }
+.flag-head svg { width: 30px; height: 30px; flex: none; }
+.figure-line { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.9rem; align-items: baseline; padding-block: 1rem; border-block: 1px solid var(--line); }
+.figure { font-family: var(--font-display); font-weight: 300; font-size: var(--s-figure); line-height: 0.9; letter-spacing: -0.03em; font-variant-numeric: lining-nums; white-space: nowrap; }
+.figure small { font-size: 0.32em; font-weight: 600; letter-spacing: 0.02em; margin-left: 0.25em; }
+.green .figure { color: var(--leaf-ink); }
+.red .figure { color: var(--signal-ink); }
+.flag-list li { padding: 0.55rem 0 0.55rem 1.4rem; position: relative; border-bottom: 1px solid var(--line); }
+.flag-list li:last-child { border-bottom: 0; }
+.flag-list li::before { content: ""; position: absolute; left: 0.1rem; top: 1.05rem; width: 0.55rem; height: 0.55rem; border-radius: 2px; }
+.green .flag-list li::before { background: var(--leaf); }
+.red .flag-list li::before { background: var(--signal); }
+.both { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.9rem; align-items: center; padding: 1rem 1.2rem; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.both-mark { display: flex; }
+.both-mark svg { width: 26px; height: 26px; }
+.both-mark svg + svg { margin-left: -8px; }
+
+/* Safety */
+.prec { display: grid; gap: 0; border-top: 1px solid var(--ink); }
+.prec li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.4rem 1rem; padding-block: 0.9rem; border-bottom: 1px solid var(--line); align-items: baseline; }
+.prec .label { font-weight: 700; }
+.prec .count { font-family: var(--font-display); font-size: 1.15rem; white-space: nowrap; }
+.prec .under { font-size: var(--s-small); color: var(--ink-2); white-space: nowrap; }
+.prec .meter { grid-column: 1 / -1; height: 8px; border-radius: 999px; background: var(--track); overflow: hidden; }
+.prec .meter i { display: block; height: 100%; width: 50%; background: var(--leaf); border-radius: 0 4px 4px 0; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); border-top: 1px solid var(--ink); }
+.stat { display: grid; gap: 0.5rem; align-content: start; padding: 1.1rem 0.25rem 1.25rem 0; border-bottom: 1px solid var(--line); min-width: 0; }
+.stat .figure { color: var(--ink); }
+.stat p { font-size: 0.98rem; line-height: 1.4; color: var(--ink-2); max-width: 26ch; }
+
+/* Influences chart */
+.chart { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem 1rem 1rem; display: grid; gap: 0.9rem; min-width: 0; }
+.chart-head { display: grid; gap: 0.25rem; }
+.scale-key { font-size: 0.8rem; color: var(--ink-2); }
+.rows { display: grid; gap: 0.2rem; }
+.crow, .axis { display: grid; grid-template-columns: minmax(0, 1fr) 3rem; gap: 0.2rem 0.75rem; align-items: center; }
+.crow { padding: 0.5rem; border-radius: 10px; min-height: 44px; }
+.crow:hover, .crow:focus-visible { background: var(--leaf-soft); }
+.clabel { grid-column: 1 / -1; font-size: 0.95rem; line-height: 1.3; }
+.track { position: relative; height: 22px; background-image: linear-gradient(to right, var(--line) 1px, transparent 1px); background-size: 25% 100%; border-right: 1px solid var(--line); border-left: 1px solid var(--on-sage-2); }
+.bar-fill { position: absolute; left: 0; top: 50%; height: 12px; transform: translateY(-50%); width: calc(var(--v) * 100%); background: var(--bar); border-radius: 0 6px 6px 0; }
+.crow.top .bar-fill { background: var(--bar-top); }
+.cval { text-align: right; font-family: var(--font-display); font-weight: 600; font-variant-numeric: tabular-nums; }
+.axis { padding: 0 0.5rem; }
+.axis .spacer { display: none; }
+.ticks { position: relative; height: 1.2rem; font-size: 0.78rem; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.ticks > span { position: absolute; top: 0; transform: translateX(-50%); white-space: nowrap; }
+.ticks > span:first-child { transform: none; }
+.ticks > span:last-child { transform: translateX(-100%); }
+.ticks .w { display: none; }
+details.tablev summary { cursor: pointer; font-weight: 700; color: var(--leaf-ink); min-height: 44px; display: flex; align-items: center; width: fit-content; }
+.tscroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 380px; font-size: var(--s-small); }
+th, td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--line); }
+th { color: var(--ink-2); }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+.tip { position: fixed; z-index: 20; pointer-events: none; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-radius: 12px; padding: 0.55rem 0.75rem; box-shadow: 0 8px 28px rgba(8, 24, 16, 0.18); font-size: 0.85rem; line-height: 1.35; max-width: 250px; }
+.tip b { display: block; font-family: var(--font-display); font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+.tip span { display: block; color: var(--ink-2); }
+
+/* People band */
+.band { background: var(--forest); color: var(--on-forest); }
+.band .source, .band .ink-2 { color: var(--on-forest-2); }
+.band .sec { border-top: 0; }
+.people { display: grid; gap: 2rem; }
+.timeline { position: relative; display: grid; gap: 0; margin-top: 0.5rem; }
+.timeline li { display: grid; grid-template-columns: 4.2rem 1.4rem minmax(0, 1fr); gap: 0 0.6rem; align-items: start; padding-bottom: 1.2rem; position: relative; }
+.timeline li::before { content: ""; position: absolute; left: calc(4.2rem + 0.6rem + 0.7rem - 1px); top: 0.5rem; bottom: -0.2rem; width: 2px; background: var(--forest-line); }
+.timeline li:last-child::before { display: none; }
+.timeline .date { font-family: var(--font-display); font-weight: 600; }
+.timeline .dot { width: 0.85rem; height: 0.85rem; border-radius: 50%; background: var(--sage); margin: 0.4rem auto 0; position: relative; z-index: 1; box-shadow: 0 0 0 3px var(--forest); }
+.timeline .what { color: var(--on-forest-2); }
+.timeline .what b { color: var(--on-forest); font-family: var(--font-display); font-weight: 600; }
+.band .stats { border-top-color: var(--on-forest); }
+.band .stat { border-bottom-color: var(--forest-line); }
+.band .stat .figure { color: var(--on-forest); }
+.band .stat p { color: var(--on-forest-2); }
+
+/* Advice */
+.advice { display: grid; gap: 2rem; }
+.advice-lead { display: grid; gap: 0.8rem; align-content: start; }
+.advice-lead .figure { color: var(--leaf-ink); }
+.advice-lead p { font-family: var(--font-display); font-size: clamp(1.4rem, 1.15rem + 1vw, 1.9rem); line-height: 1.2; letter-spacing: -0.015em; max-width: 22ch; }
+.advice-list li { padding-block: 0.9rem; border-bottom: 1px solid var(--line); }
+.advice-list li:first-child { border-top: 1px solid var(--ink); }
+
+/* Evidence */
+.evidence { display: grid; gap: 0; border-top: 1px solid var(--ink); }
+.ev { display: grid; gap: 0.6rem; padding-block: 1.25rem; border-bottom: 1px solid var(--line); min-width: 0; }
+.ev .figure { color: var(--ink); }
+.ev sup a { display: inline-block; min-width: 44px; min-height: 44px; margin: -14px -12px -18px -10px; padding: 12px 0 0 12px; text-decoration: none; color: var(--leaf-ink); font-weight: 700; }
+
+/* Method */
+.limits li { padding: 0.75rem 0; border-bottom: 1px solid var(--line); max-width: 72ch; }
+.protect { background: var(--sage); border-radius: var(--radius); padding: 1.4rem 1.5rem; display: grid; gap: 0.6rem; max-width: 72ch; }
+.protect p { color: var(--ink); }
+
+/* Support */
+.support { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0 2rem; border-top: 1px solid var(--ink); }
+.support > div { display: grid; gap: 0.25rem; align-content: start; padding-block: 1.1rem; border-bottom: 1px solid var(--line); min-width: 0; }
+.support .call { font-family: var(--font-display); font-size: 1.35rem; font-weight: 600; font-variant-numeric: tabular-nums; user-select: all; overflow-wrap: anywhere; }
+.support a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Footer */
+footer { background: var(--forest); color: var(--on-forest-2); }
+footer .wrap { padding-block: 2.5rem 3rem; display: grid; gap: 1.5rem; font-size: var(--s-small); }
+footer h2 { font-size: 1.1rem; color: var(--on-forest); }
+footer ol { margin: 0; padding-left: 1.4rem; display: grid; gap: 0; }
+footer a { color: var(--on-forest); }
+footer ol a { display: inline-block; padding-block: 0.7rem; }
+footer .foot-meta { display: grid; gap: 0.3rem; border-top: 1px solid var(--forest-line); padding-top: 1.25rem; }
+
+/* 768px: two-up panels */
+@media (min-width: 768px) {
+  .flags { grid-template-columns: 1fr 1fr; }
+  .crow, .axis { grid-template-columns: minmax(0, 13rem) minmax(0, 1fr) 3rem; gap: 0.75rem; }
+  .clabel { grid-column: auto; }
+  .axis .spacer { display: block; }
+  .ticks .w { display: inline; }
+  .ticks .n { display: none; }
+  .scale-key { display: none; }
+  .evidence { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 2rem; }
+  .people .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.5rem; }
+  .ev.wide { grid-column: 1 / -1; }
+  .chart { padding: 1.5rem 1.5rem 1.2rem; }
+}
+/* 1024px: editorial grid with the vertical rail */
+@media (min-width: 1024px) {
+  .sec { padding-block: 4.5rem; }
+  .frame { grid-template-columns: 3rem minmax(0, 1fr); gap: 2.5rem; }
+  .rail { display: block; position: relative; }
+  .rail span { position: sticky; top: 2rem; display: block; writing-mode: vertical-rl; transform: rotate(180deg); font-size: var(--s-label); font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-2); padding: 0.9rem 0.45rem; border-left: 2px solid var(--leaf); }
+  .band .rail span { color: var(--on-forest-2); border-left-color: var(--sage); }
+  .hero-grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 3rem; align-items: end; padding-block: 4.5rem 4rem; }
+  .two { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: start; }
+  .safety { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 3rem; align-items: start; }
+  .people { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 3.5rem; }
+  .advice { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 3.5rem; }
+  .evidence { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 1440px) {
+  .hero h1 { letter-spacing: -0.04em; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+<style>body{margin:0}[hidden]{display:none!important}</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="flag" viewBox="0 0 32 32">
+      <path d="M8 29V4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M8.5 5.5c4.5-2.6 8.4 2.3 15.5 0v12c-7.1 2.3-11-2.6-15.5 0z" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="bar">
+      <div class="brand">Preventative Safeguarding VIP <span>University of Bath</span></div>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <h1><span class="flag-r">Red flags,</span><br><span class="flag-g">green flags</span></h1>
+        <p class="dek">How young adults keep themselves safe when choosing a partner. Early findings from our survey of 18 to 25 year olds.</p>
+        <div class="meta">
+          <span><b>10</b> responses so far</span>
+          <span>Collected 23 to 29 November 2026</span>
+          <span>Updated 5 December 2026</span>
+        </div>
+      </div>
+      <section class="gap-card" aria-labelledby="gap-h">
+        <h2 id="gap-h">Spotting a red flag, then acting on it</h2>
+        <div class="ring-row">
+          <svg class="ring" viewBox="0 0 120 120" role="img" aria-label="7 out of 10">
+            <circle class="trk" cx="60" cy="60" r="50"/>
+            <circle class="val" cx="60" cy="60" r="50" stroke="var(--leaf)" stroke-dasharray="219.9 314.2"/>
+            <text class="big" x="60" y="64" text-anchor="middle">7</text>
+            <text class="of" x="60" y="84" text-anchor="middle">OF 10</text>
+          </svg>
+          <p><strong>Felt at least fairly confident</strong> they could recognise a red flag in a potential partner.</p>
+        </div>
+        <div class="ring-row">
+          <svg class="ring" viewBox="0 0 120 120" role="img" aria-label="5 out of 10">
+            <circle class="trk" cx="60" cy="60" r="50"/>
+            <circle class="val" cx="60" cy="60" r="50" stroke="var(--signal)" stroke-dasharray="157.1 314.2"/>
+            <text class="big" x="60" y="64" text-anchor="middle">5</text>
+            <text class="of" x="60" y="84" text-anchor="middle">OF 10</text>
+          </svg>
+          <p><strong>Had noticed a behaviour that worried them</strong> and carried on with the relationship anyway.</p>
+        </div>
+        <p class="source">Questions 12 and 13, 10 answers.</p>
+      </section>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="sec" aria-labelledby="conf-h">
+    <div class="wrap frame">
+      <div class="rail" aria-hidden="true"><span>Confidence</span></div>
+      <div class="body two">
+        <div class="measure" style="display:grid;gap:1rem">
+          <h2 id="conf-h">Confidence didn't always lead to action</h2>
+          <p>Several of the people who carried on despite a concern also described themselves as confident at spotting red flags. Feeling able to recognise a warning sign and choosing to act on it look like two separate steps.</p>
+          <p>Nobody explained why they carried on. That is the question we most want to explore in the focus groups.</p>
+        </div>
+        <figure style="margin:0">
+          <p class="pull">“Very confident at spotting red flags, but I don't always act on it, depending on what I want at the time.”</p>
+          <figcaption class="pull-note">One respondent, lightly paraphrased to protect their anonymity.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="flags-h">
+    <div class="wrap frame">
+      <div class="rail" aria-hidden="true"><span>Flags</span></div>
+      <div class="body">
+        <h2 id="flags-h">What people watch for</h2>
+        <div class="flags">
+          <div class="flag-panel green">
+            <div class="flag-head"><svg style="color:var(--leaf)" aria-hidden="true"><use href="#flag"/></svg><h3>Green flags</h3></div>
+            <div class="figure-line"><span class="figure">5<small>of 10</small></span><p>mentioned clear communication or respect for their boundaries.</p></div>
+            <ul class="flag-list">
+              <li>Kindness, care and support</li>
+              <li>Reliability: doing what they say they will</li>
+              <li>Not rushing things</li>
+              <li>How they treat other people, and what their friends are like</li>
+              <li>Shared views on issues such as gender-based violence</li>
+            </ul>
+          </div>
+          <div class="flag-panel red">
+            <div class="flag-head"><svg style="color:var(--signal)" aria-hidden="true"><use href="#flag"/></svg><h3>Red flags</h3></div>
+            <div class="figure-line"><span class="figure">6<small>of 10</small></span><p>mentioned disrespect, towards them or towards other people.</p></div>
+            <ul class="flag-list">
+              <li>Degrading talk about women or exes, read as a sign someone won't accept “no”</li>
+              <li>Lying, or hot and cold behaviour</li>
+              <li>Pressure to rush or move fast</li>
+              <li>Obsessive or possessive behaviour, and love bombing</li>
+              <li>Heavy drinking or violence, and a gut feeling that something is off</li>
+            </ul>
+          </div>
+        </div>
+        <div class="both">
+          <span class="both-mark" aria-hidden="true"><svg style="color:var(--leaf)"><use href="#flag"/></svg><svg style="color:var(--signal)"><use href="#flag"/></svg></span>
+          <p>How someone treats other people appears on both lists. People read it as a sign of a safe partner and as a warning.</p>
+        </div>
+        <p class="source">Questions 10 and 11, 10 answers, grouped into themes. We only give a number for themes mentioned by 5 or more people.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="safe-h">
+    <div class="wrap frame">
+      <div class="rail" aria-hidden="true"><span>Safety</span></div>
+      <div class="body">
+        <h2 id="safe-h">How people kept themselves safe</h2>
+        <div class="safety">
+          <div style="display:grid;gap:1rem;min-width:0">
+            <p class="measure">Precautions people took the first time they met someone romantically.</p>
+            <ul class="prec">
+              <li><span class="label">Told someone where they were going</span><span class="count num">5 of 10</span><span class="meter" aria-hidden="true"><i></i></span></li>
+              <li><span class="label">Met in a public place</span><span class="under">fewer than 5</span></li>
+              <li><span class="label">Shared their live location with friends or family</span><span class="under">fewer than 5</span></li>
+              <li><span class="label">Met during the day</span><span class="under">fewer than 5</span></li>
+            </ul>
+          </div>
+          <div style="display:grid;gap:1.2rem;min-width:0">
+            <div class="stats">
+              <div class="stat"><span class="figure">7<small>of 10</small></span><p>took at least one precaution</p></div>
+              <div class="stat"><span class="figure">8<small>of 10</small></span><p>told someone they were seeing this person</p></div>
+            </div>
+            <p class="measure">Telling someone where you are and telling them who you're with turned out to be separate habits. Some people shared where they were going without telling anyone about the relationship.</p>
+          </div>
+        </div>
+        <p class="source">Questions 8 and 9, 10 answers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="inf-h">
+    <div class="wrap frame">
+      <div class="rail" aria-hidden="true"><span>Influences</span></div>
+      <div class="body">
+        <div class="measure" style="display:grid;gap:1rem">
+          <h2 id="inf-h">What shapes their decisions</h2>
+          <p>Asked how often eight things influence whether they pursue a relationship, people put their own values and boundaries well ahead of everything else. Friends' opinions came next, and social media portrayals of relationships came last.</p>
+        </div>
+        <figure class="chart" style="margin:0">
+          <div class="chart-head">
+            <h3>How often each one influenced their decisions</h3>
+            <p class="source">Average answer from 1 (Not at all) to 5 (Always), 10 answers each.</p>
+            <p class="scale-key">1 Not at all · 2 Rarely · 3 Sometimes · 4 Often · 5 Always</p>
+          </div>
+          <div class="axis" aria-hidden="true">
+            <span class="spacer"></span>
+            <div class="ticks">
+              <span style="left:0%"><span class="w">Not at all</span><span class="n">1</span></span>
+              <span style="left:25%"><span class="w">Rarely</span><span class="n">2</span></span>
+              <span style="left:50%"><span class="w">Sometimes</span><span class="n">3</span></span>
+              <span style="left:75%"><span class="w">Often</span><span class="n">4</span></span>
+              <span style="left:100%"><span class="w">Always</span><span class="n">5</span></span>
+            </div>
+            <span></span>
+          </div>
+          <ul class="rows" id="rows" aria-label="Average influence scores, highest first"></ul>
+          <figcaption class="source">Averages of 10 answers can still move with each new response. People can also underrate influences they are less aware of, so a low score for social media doesn't prove it has little effect.</figcaption>
+          <details class="tablev">
+            <summary>Show the numbers as a table</summary>
+            <div class="tscroll">
+              <table>
+                <thead><tr><th scope="col">Influence</th><th scope="col" class="n">Average (1 to 5)</th><th scope="col" class="n">Answers</th></tr></thead>
+                <tbody id="tbody"></tbody>
+              </table>
+            </div>
+          </details>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <section class="sec" aria-labelledby="who-h">
+      <div class="wrap frame">
+        <div class="rail" aria-hidden="true"><span>Respondents</span></div>
+        <div class="body people">
+          <div style="display:grid;gap:1rem;align-content:start">
+            <h2 id="who-h">Who has answered so far</h2>
+            <p class="ink-2 measure">Running total of responses since the team started sharing the survey.</p>
+            <ol class="timeline" style="list-style:none;padding:0;margin:0">
+              <li><span class="date">23 Nov</span><span class="dot" aria-hidden="true"></span><span class="what"><b>5</b> responses on the day the team shared the survey in person</span></li>
+              <li><span class="date">25 Nov</span><span class="dot" aria-hidden="true"></span><span class="what"><b>6</b> in total</span></li>
+              <li><span class="date">27 Nov</span><span class="dot" aria-hidden="true"></span><span class="what"><b>8</b> in total</span></li>
+              <li><span class="date">29 Nov</span><span class="dot" aria-hidden="true"></span><span class="what"><b>10</b> in total</span></li>
+            </ol>
+          </div>
+          <div style="display:grid;gap:1rem;align-content:start;min-width:0">
+            <div class="stats">
+              <div class="stat"><span class="figure">6<small>of 10</small></span><p>aged 20 or 21</p></div>
+              <div class="stat"><span class="figure">0</span><p>aged 24 or 25 so far</p></div>
+              <div class="stat"><span class="figure">8<small>of 10</small></span><p>describing an in-person relationship rather than a long-distance one</p></div>
+              <div class="stat"><span class="figure">5<small>of 10</small></span><p>had known the person for 3 to 6 months before seeing them romantically</p></div>
+            </div>
+            <p class="source">Questions 1, 4 and 5. Everyone who answered gave consent and was aged 18 to 25.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="sec" aria-labelledby="adv-h">
+    <div class="wrap frame">
+      <div class="rail" aria-hidden="true"><span>Advice</span></div>
+      <div class="body advice">
+        <div class="advice-lead">
+          <h2 id="adv-h">Their advice to others</h2>
+          <span class="figure">5<small>of 10</small></span>
+          <p>said to take things slowly and get to know the person first.</p>
+        </div>
+        <div style="display:grid;gap:0.8rem;align-content:start">
+          <ul class="advice-list">
+            <li>Get to know yourself first, and look for a partner who adds to a life that already feels full.</li>
+            <li>Form your own opinion of them, but take friends' worries seriously.</li>
+            <li>Be honest.</li>
+          </ul>
+          <p class="source">Question 15, 10 answers, grouped into themes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="ev-h">
+    <div class="wrap frame">
+      <div class="rail" aria-hidden="true"><span>Evidence</span></div>
+      <div class="body">
+        <h2 id="ev-h">What the wider evidence says</h2>
+        <div class="evidence">
+          <div class="ev"><span class="figure">18.2%</span><p>of 16 to 19 year olds in England and Wales experienced domestic abuse in the year to March 2025, and 12.9% of 20 to 24 year olds. Both are higher than any older age group.<sup><a href="#src-1" aria-label="Source 1">1</a></sup></p></div>
+          <div class="ev"><span class="figure">22%</span><p>of girls aged 13 to 17 in England reported physical violence or intimidation from a boyfriend. Controlling behaviour online was closely linked to abuse offline.<sup><a href="#src-2" aria-label="Source 2">2</a></sup></p></div>
+          <div class="ev"><span class="figure">10%</span><p>of 18 to 24 year olds have a romantic partner they met through a dating app such as Hinge or Tinder.<sup><a href="#src-3" aria-label="Source 3">3</a></sup></p></div>
+          <div class="ev wide"><p>The Online Safety Act 2023 requires online services where people meet and message each other, including dating apps, to assess and reduce the risks their users face.<sup><a href="#src-4" aria-label="Source 4">4</a></sup></p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="lim-h">
+    <div class="wrap frame">
+      <div class="rail" aria-hidden="true"><span>Method</span></div>
+      <div class="body two">
+        <div style="display:grid;gap:1rem;align-content:start">
+          <h2 id="lim-h">What this data can and can't show</h2>
+          <ul class="limits">
+            <li>Ten responses is a small sample, and every figure here could change as more people take part.</li>
+            <li>Half the responses arrived on the day the team shared the survey in person, so respondents are likely to be people connected to the team rather than a cross-section of young adults.</li>
+            <li>Everything is self-reported, and a few open answers didn't read as serious.</li>
+            <li>Answers to question 14 are scored from 1 (Not at all) to 5 (Always) so they can be averaged.</li>
+            <li>Open answers were grouped into themes in a first pass, which a second member of the team will check.</li>
+          </ul>
+        </div>
+        <div class="protect">
+          <h3>How we protect participants</h3>
+          <p>The survey is anonymous. We never show a group smaller than five people, and we don't break answers down by age or any other characteristic. Smaller groups are described in words, and quotes are paraphrased.</p>
+          <p>Responses are kept on University of Bath systems, and the study has a favourable ethics opinion from the University's Social Science Research Ethics Committee (reference 14629&#8209;19421).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="help-h">
+    <div class="wrap frame">
+      <div class="rail" aria-hidden="true"><span>Support</span></div>
+      <div class="body">
+        <h2 id="help-h">If anything here affects you</h2>
+        <div class="support">
+          <div><p>In an emergency, call</p><p class="call">999</p></div>
+          <div><p>National Domestic Abuse Helpline, free and open 24 hours</p><p class="call">0808 2000 247</p></div>
+          <div><p>University of Bath Student Support, 9am to 5pm, Monday to Friday</p><p class="call">+44 (0)1225 383838</p><p class="num" style="user-select:all;overflow-wrap:anywhere">studentsupport@bath.ac.uk</p></div>
+          <div><p>Relationship support</p><a href="https://relate.org.uk" target="_blank" rel="noopener">Relate</a><a href="https://relationship-works.co.uk" target="_blank" rel="noopener">Relationship Works, Bath and Bristol</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>Sources</h2>
+    <ol>
+      <li id="src-1"><a href="https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/articles/domesticabusevictimcharacteristicsenglandandwales/yearendingmarch2025" target="_blank" rel="noopener">Office for National Statistics (2025), Domestic abuse victim characteristics, England and Wales: year ending March 2025</a></li>
+      <li id="src-2"><a href="https://www.bristol.ac.uk/news/2015/february/stir-study.html" target="_blank" rel="noopener">University of Bristol (2015), STIR study of teenage relationships</a></li>
+      <li id="src-3"><a href="https://www.nuffieldfoundation.org/?p=46263" target="_blank" rel="noopener">Nuffield Foundation (2025), Growing up online: relationships, citing YouGov</a></li>
+      <li id="src-4"><a href="https://www.legislation.gov.uk/ukpga/2023/50/contents" target="_blank" rel="noopener">Online Safety Act 2023</a></li>
+    </ol>
+    <div class="foot-meta">
+      <p>Preventative Safeguarding Approaches VIP, University of Bath. Survey: How Do Young Adults Choose Romantic Partners? Open to 18 to 25 year olds with experience of choosing a romantic partner; ask a member of the team for the link.</p>
+      <p>Version 3, 5 December 2026. Prepared by Jindu Eze.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="tip" id="tip" hidden role="status" aria-live="polite"></div>
+
+<script>
+  // Aggregates only: Q14 averages of 10 answers, scored 1 = Not at all to 5 = Always.
+  var DATA = [
+    { item: "My own personal values and boundaries", mean: 4.1, n: 10 },
+    { item: "Opinions of friends", mean: 3.7, n: 10 },
+    { item: "Expectations within my social group", mean: 3.3, n: 10 },
+    { item: "Opinions of family", mean: 3.3, n: 10 },
+    { item: "My previous relationship experiences", mean: 3.0, n: 10 },
+    { item: "Expectations about gender roles", mean: 2.9, n: 10 },
+    { item: "Cultural or religious expectations", mean: 2.8, n: 10 },
+    { item: "Social media portrayals of relationships", mean: 2.6, n: 10 }
+  ];
+  var WORDS = ["Not at all", "Rarely", "Sometimes", "Often", "Always"];
+  function oneDp(x) { return (Math.round(x * 10) / 10).toFixed(1); }
+  function describe(m) {
+    var lo = Math.floor(m), hi = Math.ceil(m);
+    return lo === hi ? "Exactly " + WORDS[lo - 1] : "Between " + WORDS[lo - 1] + " and " + WORDS[hi - 1];
+  }
+  var rows = document.getElementById("rows"), tbody = document.getElementById("tbody");
+  var top = Math.max.apply(null, DATA.map(function (d) { return d.mean; }));
+  DATA.forEach(function (d) {
+    var li = document.createElement("li");
+    li.className = "crow" + (d.mean === top ? " top" : "");
+    li.tabIndex = 0;
+    li.setAttribute("aria-label", d.item + ": average " + oneDp(d.mean) + " out of 5, " + describe(d.mean).toLowerCase() + ", from " + d.n + " answers");
+    var lab = document.createElement("span"); lab.className = "clabel"; lab.textContent = d.item;
+    var tr = document.createElement("span"); tr.className = "track";
+    var bar = document.createElement("span"); bar.className = "bar-fill"; bar.style.setProperty("--v", ((d.mean - 1) / 4).toFixed(4));
+    tr.appendChild(bar);
+    var val = document.createElement("span"); val.className = "cval"; val.textContent = oneDp(d.mean);
+    li.appendChild(lab); li.appendChild(tr); li.appendChild(val); li._d = d;
+    rows.appendChild(li);
+    var r = document.createElement("tr");
+    [d.item, oneDp(d.mean), String(d.n)].forEach(function (t, i) { var c = document.createElement("td"); if (i) c.className = "n"; c.textContent = t; r.appendChild(c); });
+    tbody.appendChild(r);
+  });
+  var tip = document.getElementById("tip");
+  function fill(d) {
+    tip.textContent = "";
+    var b = document.createElement("b"); b.textContent = oneDp(d.mean) + " out of 5";
+    var s1 = document.createElement("span"); s1.textContent = d.item;
+    var s2 = document.createElement("span"); s2.textContent = describe(d.mean) + " · " + d.n + " answers";
+    tip.appendChild(b); tip.appendChild(s1); tip.appendChild(s2);
+  }
+  function place(x, y) {
+    tip.hidden = false;
+    var w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.min(Math.max(8, x + 14), window.innerWidth - w - 8) + "px";
+    var t = y - h - 14; tip.style.top = (t < 8 ? y + 18 : t) + "px";
+  }
+  rows.addEventListener("pointermove", function (e) { var li = e.target.closest(".crow"); if (!li) { tip.hidden = true; return; } fill(li._d); place(e.clientX, e.clientY); });
+  rows.addEventListener("pointerleave", function () { tip.hidden = true; });
+  rows.addEventListener("focusin", function (e) { var li = e.target.closest(".crow"); if (!li) return; var r = li.querySelector(".bar-fill").getBoundingClientRect(); fill(li._d); place(r.right, r.top); });
+  rows.addEventListener("focusout", function () { tip.hidden = true; });
+  window.addEventListener("scroll", function () { tip.hidden = true; }, { passive: true });
+</script>
+
+</body>
+</html>
