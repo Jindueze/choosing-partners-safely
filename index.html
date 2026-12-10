@@ -115,6 +115,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .dek { font-size: var(--s-lead); line-height: 1.5; color: var(--on-forest); max-width: 34ch; margin-top: 1.4rem; }
 .meta { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; margin-top: 1.6rem; color: var(--on-forest-2); font-size: var(--s-small); }
 .meta b { color: var(--on-forest); }
+.meta a { color: var(--on-forest); display: inline-flex; align-items: center; min-height: 44px; margin-block: -12px; }
 
 .gap-card { background: var(--sage); color: var(--ink); border-radius: var(--radius); padding: 1.5rem; display: grid; gap: 1.25rem; align-content: start; }
 .gap-card h2 { font-size: clamp(1.4rem, 1.2rem + 0.8vw, 1.8rem); }
@@ -231,8 +232,13 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
 .ev .figure { color: var(--ink); }
 .ev sup a { display: inline-block; min-width: 44px; min-height: 44px; margin: -14px -12px -18px -10px; padding: 12px 0 0 12px; text-decoration: none; color: var(--leaf-ink); font-weight: 700; }
 
-/* Method */
-.limits li { padding: 0.75rem 0; border-bottom: 1px solid var(--line); max-width: 72ch; }
+/* Habits */
+.recs { border-top: 1px solid var(--ink); }
+.recs li { padding: 1rem 0 1rem 1.5rem; position: relative; border-bottom: 1px solid var(--line); max-width: 60ch; }
+.recs li::before { content: ""; position: absolute; left: 0.1rem; top: 1.5rem; width: 0.6rem; height: 0.6rem; border-radius: 2px; background: var(--leaf); }
+.recs strong { font-family: var(--font-display); font-weight: 650; }
+
+/* About */
 .protect { background: var(--sage); border-radius: var(--radius); padding: 1.4rem 1.5rem; display: grid; gap: 0.6rem; max-width: 72ch; }
 .protect p { color: var(--ink); }
 
@@ -308,7 +314,8 @@ footer .foot-meta { display: grid; gap: 0.3rem; border-top: 1px solid var(--fore
         <div class="meta">
           <span><b>10</b> responses so far</span>
           <span>Collected 23 to 29 November 2026</span>
-          <span>Updated 5 December 2026</span>
+          <span>Updated 10 December 2026</span>
+          <a href="#about">About the research</a>
         </div>
       </div>
       <section class="gap-card" aria-labelledby="gap-h">
@@ -527,25 +534,20 @@ footer .foot-meta { display: grid; gap: 0.3rem; border-top: 1px solid var(--fore
     </div>
   </section>
 
-  <section class="sec" aria-labelledby="lim-h">
+  <section class="sec" aria-labelledby="rec-h">
     <div class="wrap frame">
-      <div class="rail" aria-hidden="true"><span>Method</span></div>
+      <div class="rail" aria-hidden="true"><span>Habits</span></div>
       <div class="body two">
-        <div style="display:grid;gap:1rem;align-content:start">
-          <h2 id="lim-h">What this data can and can't show</h2>
-          <ul class="limits">
-            <li>Ten responses is a small sample, and every figure here could change as more people take part.</li>
-            <li>Half the responses arrived on the day the team shared the survey in person, so respondents are likely to be people connected to the team rather than a cross-section of young adults.</li>
-            <li>Everything is self-reported, and a few open answers didn't read as serious.</li>
-            <li>Answers to question 14 are scored from 1 (Not at all) to 5 (Always) so they can be averaged.</li>
-            <li>Open answers were grouped into themes in a first pass, which a second member of the team will check.</li>
-          </ul>
+        <div class="measure" style="display:grid;gap:1rem;align-content:start">
+          <h2 id="rec-h">Three habits for meeting someone new</h2>
+          <p>Our findings suggest that spotting a warning sign is easier than acting on it. These habits put a plan in place before you need one.</p>
+          <p class="source">Recommended by the project team.</p>
         </div>
-        <div class="protect">
-          <h3>How we protect participants</h3>
-          <p>The survey is anonymous. We never show a group smaller than five people, and we don't break answers down by age or any other characteristic. Smaller groups are described in words, and quotes are paraphrased.</p>
-          <p>Responses are kept on University of Bath systems, and the study has a favourable ethics opinion from the University's Social Science Research Ethics Committee (reference 14629&#8209;19421).</p>
-        </div>
+        <ul class="recs">
+          <li><strong>Tell someone where you're going.</strong> Let a person you trust know where you will be and when you expect to be home.</li>
+          <li><strong>Check in if your plans change.</strong> If you move on to a different place, arrange to check in with that person.</li>
+          <li><strong>Trust your instincts.</strong> If a situation feels uncertain or unsafe, take that feeling seriously. The support below is there if you need it.</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -564,6 +566,23 @@ footer .foot-meta { display: grid; gap: 0.3rem; border-top: 1px solid var(--fore
       </div>
     </div>
   </section>
+
+  <section class="sec" id="about" aria-labelledby="about-h">
+    <div class="wrap frame">
+      <div class="rail" aria-hidden="true"><span>About</span></div>
+      <div class="body two">
+        <div class="measure" style="display:grid;gap:0.9rem;align-content:start">
+          <h2 id="about-h">About the research</h2>
+          <p><strong>Strengths.</strong> The survey is anonymous and used open questions, so people could answer in their own words. Every figure on this page was checked against the full survey export.</p>
+          <p><strong>Limits.</strong> These are early findings from ten responses, mostly from people connected to the team, and all answers are self-reported. Open answers were grouped into themes by one person and will be checked by a second. Figures may change as more people take part.</p>
+        </div>
+        <div class="protect">
+          <h3>How we protect participants</h3>
+          <p>We never show a group smaller than five people or break answers down by age or any other characteristic, and quotes are paraphrased. Responses are kept on University of Bath systems, and the study has a favourable ethics opinion from the University's Social Science Research Ethics Committee (reference 14629&#8209;19421).</p>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -577,7 +596,7 @@ footer .foot-meta { display: grid; gap: 0.3rem; border-top: 1px solid var(--fore
     </ol>
     <div class="foot-meta">
       <p>Preventative Safeguarding Approaches VIP, University of Bath. Survey: How Do Young Adults Choose Romantic Partners? Open to 18 to 25 year olds with experience of choosing a romantic partner; ask a member of the team for the link.</p>
-      <p>Version 3, 5 December 2026. Prepared by Jindu Eze.</p>
+      <p>Version 4, 10 December 2026. Prepared by Jindu Eze.</p>
     </div>
   </div>
 </footer>
